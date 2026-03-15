@@ -1,6 +1,31 @@
-# Zest 🚀
+# Zest
 
 A compiled programming language powered by **LLVM** via `llvmlite`. Zest compiles `.zest` files to native machine code and JIT-executes them.
+
+## Download & Quick Start (Windows)
+
+1. Go to the [**Releases**](https://github.com/chaitanyadjx/Zest/releases) page and download **`zest.exe`**
+2. Open a terminal in the folder where `zest.exe` is saved
+3. Run any `.zest` file:
+
+```cmd
+zest.exe myprogram.zest
+```
+
+> No Python, no dependencies — just the exe and your `.zest` file.
+
+**Or add `zest.exe` to your PATH** so you can use it from anywhere:
+
+```powershell
+# In PowerShell (one-time setup)
+$env:PATH += ";C:\path\to\zest"
+# Or permanently via System Settings → Environment Variables
+```
+
+Then from any folder:
+```cmd
+zest.exe examples\features_test.zest
+```
 
 ## Project Structure
 
