@@ -1,0 +1,7 @@
+export fun double(n: int32) => (int32) {
+    return n * 2;
+}
+
+export fun get_hundred() => (int16) {
+    return 100;
+}

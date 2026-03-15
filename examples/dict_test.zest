@@ -1,0 +1,19 @@
+import { double, get_hundred } from "math.zest";
+
+fun main() {
+    let d: dict = { 10: 200, 20: 400 };
+    d[30] = get_hundred();
+
+    let a: int32 = d[10];
+    let b: int32 = d[20];
+    let c: int32 = d[30];
+
+    printf("a = ${a}");
+    printf("b = ${b}");
+    printf("c = ${c}");
+
+    let result: int32 = double(a+b+c);
+    printf("double(a+b+c) = ${result}");
+}
+
+main();

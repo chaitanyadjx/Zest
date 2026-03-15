@@ -1,0 +1,47 @@
+// Test: if / else if / else
+fun test_if() {
+    let x: int32 = 10;
+
+    if (x == 10) {
+        printf("x is 10");
+    } else if (x == 20) {
+        printf("x is 20");
+    } else {
+        printf("x is something else");
+    }
+
+    if (x > 5) {
+        printf("x > 5");
+    }
+}
+
+// Test: C-style for loop
+fun test_for() {
+    for (int32 i = 1, i <= 5, i = i + 1) {
+        printf("i = ${i}");
+    }
+}
+
+// Test: typed dict + typedef
+typedef dict<int32, int32> = intdict;
+
+fun test_dict() {
+    let d: intdict = { 1: 100, 2: 200, 3: 300 };
+
+    // for-in loop over dict keys
+    for (int32 k) in d {
+        let v: int32 = d[k];
+        printf("key=${k} val=${v}");
+    }
+}
+
+fun main() {
+    printf("--- if/else ---");
+    test_if();
+    printf("--- for loop ---");
+    test_for();
+    printf("--- dict + typedef + for-in ---");
+    test_dict();
+}
+
+main();

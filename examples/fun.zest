@@ -1,0 +1,13 @@
+fun sum(a: int32, b: int32) => (int32) {
+    return a + b;
+}
+
+fun main() => (int32) {
+    let a: int32 = 10;
+    let b: int32 = 20;
+    let c: int32 = sum(a, b);
+    print(c);
+    return 0;
+}
+
+main();

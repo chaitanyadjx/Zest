@@ -1,0 +1,9 @@
+fun main() {
+    let a: int32 = 42;
+    let b: int32 = 100;
+    printf("The value of a is ${a}");
+    printf("The value of b is ${b}");
+    printf("Their sum is ${a}");
+}
+
+main();
